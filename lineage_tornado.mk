@@ -15,6 +15,7 @@ $(call inherit-product, device/xiaomi/tornado/device.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 TARGET_CUSTOM_UDFPS := true
+WITH_GMS_COMMS_SUITE := false
 WITH_GMS := true
 WITH_PIXEL_LAUNCHER := true
 TARGET_USE_MAPS := false
